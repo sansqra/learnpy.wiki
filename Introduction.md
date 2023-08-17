@@ -1,4 +1,6 @@
-### I. Pre-reqs:
+### I. Pre-reqs
+
+Read the following:
 [README.md](https://github.com/sansqra/learnpy)
 
 ### II. Moving around the terminal (Good to know)
