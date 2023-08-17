@@ -18,4 +18,4 @@ print("Hello World!")
 
 ```
 
-2. Hit `Enter` after you are done typing to see the result.
+3. Hit `Enter` after you are done typing to see the result.
