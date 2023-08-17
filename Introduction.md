@@ -19,3 +19,5 @@ print("Hello World!")
 ```
 
 3. Hit `Enter` after you are done typing to see the result.
+
+### Go ahead and play around!
