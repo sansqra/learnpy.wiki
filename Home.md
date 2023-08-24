@@ -13,5 +13,5 @@ If you're interested in more gossip, then here you go:
 
 ### III. Syllabus
 
-![Python Syllabus - B.Com Elective 2023](https://github.com/sansqra/learnpy/blob/e6fe2fdd558aefa2457fcf285771abbb0d7f723f/syllabus_python_bcom.png)
+![Python Syllabus - B.Com Elective 2023](https://github.com/sansqra/learnpy/blob/bead9f61a0566895910fac5dff06784909d15216/wiki_media/home/syllabus_python_bcom.png)
 
