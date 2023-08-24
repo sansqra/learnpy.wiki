@@ -123,4 +123,11 @@ NOTE:
 
 >>> 4 + (5 * 3)
 19
+
+>>> 7 / 0 # check out what happens on a divide by 0
+Traceback (most recent call last):
+  File "<pyshell#19>", line 1, in <module>
+    7 / 0
+ZeroDivisionError: division by zero
 ```
+
