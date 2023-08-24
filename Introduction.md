@@ -1,4 +1,6 @@
-# Stuff you need when programming with Python.
+# Getting started with Python!
+
+## Part I
 
 ## 1. Installing Python / using Python
 
@@ -14,7 +16,7 @@ For MacOS - https://youtube.com/shorts/cTn1mTnFuRI?feature=share
 
 Programiz - https://www.programiz.com/python-programming/online-compiler/
 
-### References
+## 2. References
 
 Reading/Interactive 
 - Learn Python - https://www.learnpython.org/
@@ -24,7 +26,7 @@ Video (YouTube)
 - freeCodeCamp Complete Python - https://youtu.be/rfscVS0vtbw?si=UhqoKxDudW7fx5NL
 
 
-## 2. Creating a GitHub Account (Optional)
+## 3. Creating a GitHub Account (Optional)
 
 - This would go hand in hand with the lectures.
 
@@ -37,12 +39,15 @@ Video (YouTube)
 </div>
 
 ---
-### II. Moving around the terminal (Good to know)
+
+## Part II
+
+### I. Moving around the terminal (Optional)
 
 [Navigating between directories/folders on the terminal](https://youtube.com/shorts/fEw1qguuk0s?feature=share)
 
 
-### III. Your first Python program
+### II. Your first Python program
 
 1. Open IDLE (bundled with your Python installation - use Finder on macOS or windows search to locate it.)
 
