@@ -15,7 +15,7 @@ Here's a diagram visualizing what it looks like
 
 ---
 
-## How do I learn it?
+## What do I keep in mind when learning Python to speed up my overall learning?
 - Every language out there has grammar (syntax) and semantics, i.e a correct way to spell and/or form sentences & creating meaningful sentences.
 - It's the same thing with Python. You've to learn the valid rules to write valid code, and then write code that is meaningful, i.e. doesn't have errors.
 
@@ -28,7 +28,7 @@ NOTE:
 
 ---
 
-# Python Variables
+## Python Variables
 
 - Now that we know, that a program requires data to perform operations, we need to know how to store and use that data in our code.
 - For that, we have variables.
@@ -46,14 +46,81 @@ NOTE:
 - The reason it is called `variable`, is because the value stored in `age` can be reassigned to something else, that is, the value can change/vary.
 
 ```py
+
 >>> age = 18
 >>> print(age)
 18
 >>> age = 55
->>> age # <- can also do this
+>>> age # <- can also do this to avoid writing "print" in the IDLE env
 55
 
 ```
 
+NOTE: The "# ..." hash symbol followed by some text is known as a comment. And it is ignored by Python when executing code. It is used to leave a message for other developers, or for yourself for an explanation or reference.
+
 ---
 
+## Python Data Types
+
+- We have seen some number, in the `age` variable we created.
+- Let's see its type
+```py
+>>> age = 18
+>>> print(type(age)) # printing the type of the data stored in the variable 'age'
+<class 'int'>
+```
+- We see that age has the type int.
+
+- Let's see what other types exist.
+
+```py
+
+>>> type("hello")
+<class 'str'>
+>>> type('hello')
+<class 'str'>
+>>> type("hello123")
+<class 'str'>
+>>> type(1.3)
+<class 'float'>
+```
+- Here we see that there are string, which are just text data, and are represented with double or single quotes. 
+- There's also floating point numbers, that have a decimal point.
+
+NOTE:
+- Python Strings can contain numbers, spaces and special characters ( eg: "2434_sf lwt!`") as long as it is within single or double quotes.
+- A single unit of a string is known as a character, i.e in the string "2hello", "2" is a character.
+
+## Arithmetic Operations on `int` and `float`
+
+```py
+>>> 8 + 1 # addition
+9
+
+>>> 9.3 + 6 # addition with floating point
+15.3
+
+>>> 1.2 - 1.3 # floating point subtraction: note computers are not very good with precision of floating points, hence this output
+-0.10000000000000009
+
+>>> 99 / 3 # division always returns floating point numbers.
+33.0
+
+>>> 99 / 4
+24.75
+
+>>> 99 // 4 # this is truncated division. It rounds down the floating point to the nearest integer.
+24
+
+>>> 4 * 5 # this is multiplication, it returns a float or int, depending on the type of values you provide. you can just check the type with: type(4 * 5)
+20
+
+>>> 4 ** 5 # this is the power operator. 4 raised to 5 -> 4^5
+1024
+
+>>> 4 + 5 * 3 # this will follow bodmas, but if you want to know the grouping of operations to give precedence, you can follow the below example.
+19
+
+>>> 4 + (5 * 3)
+19
+```
