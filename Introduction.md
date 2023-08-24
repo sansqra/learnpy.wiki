@@ -51,9 +51,10 @@ Video (YouTube)
 
 1. Open IDLE (bundled with your Python installation - use Finder on macOS or windows search to locate it.)
 
-2. It will look ike the image below
+2. It will look like the image below
+![IDLE UI](https://github.com/sansqra/learnpy/blob/bead9f61a0566895910fac5dff06784909d15216/wiki_media/introduction/idle_ui.png)
 
-2. Start typing the following next to the ">>>" symbol
+3. Start typing the following next to the ">>>" symbol
 ```py
 
 print("Hello World!")
