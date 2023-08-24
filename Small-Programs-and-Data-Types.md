@@ -4,7 +4,7 @@ Here's a diagram visualizing what it looks like
 <br>
 ![Anatomy of a program](https://github.com/sansqra/learnpy/blob/a7e1ec529303ba0cc7f3164b656fec1fe3893fa6/wiki_media/small_programs_and_data/anatomy_of_a_program.png)
 
-- The data that wish to perform some operation on is passed to the computer along with the `instructions/code` that you write, so as to do what you wish said data.
+- The data that you wish to perform some operation on is passed to the computer along with the `instructions/code` that you write, to get an output.
 - If your program has no errors, it executes the instructions you provided over the data and returns the desired result.
 
 > Example: Writing a program that takes two numbers and adds them.
