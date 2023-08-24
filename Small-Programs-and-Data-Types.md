@@ -38,11 +38,13 @@ NOTE:
 >>> age = 18
 >>> print(age)
 18
+
 ```
 (Don't forget to hit enter after you finish typing to execute the instruction of creating the variable as shown in the snippet.)
 
+- We can read this as "store 18 in some memory location and call that location age".
 - The above code snippet, reserves a place in memory (the RAM in your computer) and references it with the name `age`.
-- 
+- Every variable has a type that is associated with the data that is stored in it (here `age` is an integer). We will see this in the next section.
 - The reason it is called `variable`, is because the value stored in `age` can be reassigned to something else, that is, the value can change/vary.
 
 ```py
@@ -93,6 +95,7 @@ NOTE:
 
 ## Arithmetic Operations on `int` and `float`
 
+Note: Using values directly without having them stored in any variables, like the examples shown below, eg: 9, "hello", 4.2 are known as **literals**
 ```py
 >>> 8 + 1 # addition
 9
