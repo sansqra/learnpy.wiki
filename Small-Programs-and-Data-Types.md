@@ -85,9 +85,12 @@ NOTE: The "# ..." hash symbol followed by some text is known as a comment. And i
 <class 'str'>
 >>> type(1.3)
 <class 'float'>
+>>> type(True)
+<class 'boolean'>
 ```
 - Here we see that there are string, which are just text data, and are represented with double or single quotes. 
 - There's also floating point numbers, that have a decimal point.
+- There are also True/False types, known as booleans.
 
 NOTE:
 - Python Strings can contain numbers, spaces and special characters ( eg: "2434_sf lwt!`") as long as it is within single or double quotes.
@@ -132,5 +135,37 @@ Traceback (most recent call last):
   File "<pyshell#19>", line 1, in <module>
     7 / 0
 ZeroDivisionError: division by zero
+
+>>> 7 % 1 # this is known as modulus or mod, used to get the remainder after division.
+0
+```
+
+## Comparisons
+
+- We mentioned earlier that `=` is an assignment operator, i.e. it is used to store a value in some memory location with some variable name.
+- So how would we check for equality and other comparisons?
+- Remember, comparison operators return a Boolean (True/False)
+
+```py
+>>> 77 == 3
+False
+
+>>> 77 == 77
+True
+
+>>> 77 > 3
+True
+
+>>> 77 < 3
+False
+
+>>> 77 >= 77 # greater than or equal to
+True
+
+>>> 77 <= 77 # less than or equal to
+True
+
+>>> 77 != 77 # does not equal to
+False
 ```
 
