@@ -140,7 +140,7 @@ ZeroDivisionError: division by zero
 0
 ```
 
-## Comparisons
+## Relational Operators / Comparisons
 
 - We mentioned earlier that `=` is an assignment operator, i.e. it is used to store a value in some memory location with some variable name.
 - So how would we check for equality and other comparisons?
