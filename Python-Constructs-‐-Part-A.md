@@ -110,6 +110,21 @@ Traceback (most recent call last):
 TypeError: 'str' object does not support item assignment
 ```
 
+## Sets
+
+These are the same sets seen in Maths. They do not have duplicate items (uniqueness). They are defined as follows:
+
+```py
+
+>>> some_nums = { 1, 2, 3 }
+>>> print(type(some_nums))
+<class 'set'>
+
+```
+
+***
+
+
 ## Conditionals and logical operators.
 
 ### if, if-else, if-elif-else statements
@@ -144,5 +159,137 @@ New Value of x: 6
 ```
 
 
+***
 
-## 
+#### What if you wanted to check multiple conditions?
+
+We use logical operators such as `and`, `or` & `not`. It is demonstrated as follows:
+
+```py
+
+'''
+  This is how you write a multiline comment (docstring).
+
+  You can also initialize multiple variables like this instead of the way shown below:
+  >>> x, y = 5, 6
+
+'''
+x = 5
+y = 6
+
+# Option 1 - This is called a nested-if which works the same as "logical and" shown in the next example
+if x < 6:
+    if y == 6:
+        x += 1
+        y *= 3
+        print("New value of x & y: ', x, ' ', y)
+
+# Option 2 - If you want both conditions to be True
+if x < 6 and y == 6:
+    x += 1
+    y *= 3
+    
+# Option 3 - If you want either one of the two conditions to be True
+if x < 6 or y == 6:
+    x += 1
+    y *= 3
+
+# Option 4 - If you want the opposite or the negative of the condition
+# i.e. if x < 6 is True then -> not x < 6 is False
+# It can be written as follows
+
+if not x < 6:
+    x += 1
+    y *= 3
+
+# Option 5 - You can chain multiple conditions by putting them in parentheses ()
+
+# Making a random boolean variable here for demo
+some_condition = False
+
+if (x < 6 and y == 6) or (not (x > 6 and y <= 6)) and (some_condition):
+    print("Hello")
+
+```
+
+***
+
+Incase the condition in the `if` fails, we might want some other code to execute, we can do that with the else block as follows:
+
+```py
+
+x, y = 5, 6
+
+if x < 5 and y > 6:
+    print("This will print if the if condition passes")
+else:
+    print("This will print if the if condition fails and we are inside the else block")
+
+```
+
+***
+
+If we have multiple conditions to check we could also use the elif (read as - else if) block:
+
+```py
+
+x, y = 5, 6
+
+if x < 5:
+    print(x)
+elif y == 6:
+    print("We are in the second condition")
+elif x > 5 and y > 6:
+    print("We are in the third condition")
+else:
+    print("None of the conditions may have matched hence we have reached the scope/block of the else statement")
+
+```
+
+* NOTE: You can mix and match if statements with logical operators and/or boolean conditions however you please.
+
+
+***
+
+## Iteration
+Many a time, we might not want to repeat ourselves; when programming, and would like to perform some action repeatedly. Hence we have programming constructs called loops.
+- Lists, strings, and tuples are collections of items, and you can perform some computation on them using some iteration too.
+
+### for-loop
+The for loop is used when we know exactly the number of times we wish to repeat something.
+
+- Here we introduce the range function. The range() function in Python generates a sequence of numbers based on provided start, stop, and step arguments, commonly used for iteration
+- We also introduce the `in` keyword that is similar to show belonging, i.e. it is the same as that seen when checking if an element belongs to a set. Example: 1 belongs to the set of Natural Numbers
+
+```py
+
+# Program to print numbers from 0 to 10
+
+# range works from start_num to end_num-1
+for i in range(0, 11):
+    print(i)
+
+```
+
+```py
+
+# Program that iterates over a list
+
+l = [1,2,3]
+
+# Option 1
+
+# The len function gives us the length of the iterable item.
+length_l = len(l)
+
+for i in range(0, length_l):
+    # indexes the list and squares the values
+    print(l[i] * 2)
+
+# Option 2
+for i in l:
+    # here i is the element in l
+    print(i * 2)
+
+```
+
