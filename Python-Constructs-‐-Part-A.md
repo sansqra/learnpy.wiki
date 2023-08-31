@@ -288,8 +288,39 @@ for i in range(0, length_l):
 
 # Option 2
 for i in l:
-    # here i is the element in l
+    # Here i is the element in l
     print(i * 2)
 
 ```
 
+### while-loop
+
+There may be cases where we don't know how many times we would want to iterate. However, we may - at that point - know that we wish to repeat some computation while some condition holds true. In such cases, we would opt-in to use a while-loop.
+
+While loops will continue to iterate until the condition being evaluated is False (similar to if-statements).
+
+A while loop is written similarly to an if-statement, where a condition/expression that evaluates to a boolean is given, the difference being that here iteration takes place.
+
+* NOTE: We can use the logical operators (`and, or, not`) the same way it was demonstrated with the if-statement.
+
+```py
+
+x, y = 5, 6
+some_random_condition = (x > y) or (y == x) # this can evaluate to either True/False
+
+# Does this loop end? - Answer this question in the discussions section.
+while x != 0 and some_random_condition:
+    y -= 1
+    x -= 2
+
+```
+
+
+```py
+
+# Here's an example of an infinite loop
+
+while True:
+    print("This will never stop until you force stop it.")
+
+```
