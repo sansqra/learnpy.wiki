@@ -299,6 +299,8 @@ There may be cases where we don't know how many times we would want to iterate. 
 
 While loops will continue to iterate until the condition being evaluated is False (similar to if-statements).
 
+?? What does the break statement do?
+
 A while loop is written similarly to an if-statement, where a condition/expression that evaluates to a boolean is given, the difference being that here iteration takes place.
 
 * NOTE: We can use the logical operators (`and, or, not`) the same way it was demonstrated with the if-statement.
