@@ -13,10 +13,7 @@ If you're interested in more gossip, then here you go:
 
 ### III. Syllabus
 
-* Reference books, Marks, etc:
-
-[Complete Course PDF](https://github.com/sansqra/learnpy/blob/e5d546d44b8cfa96d872f690bf806273d85b8f8f/syllabus_complete/OE%20Python%20Programming%20SEM%201_230814_135053.pdf)
-
+* Reference books, Marks, etc: [Complete Course PDF](https://github.com/sansqra/learnpy/blob/e5d546d44b8cfa96d872f690bf806273d85b8f8f/syllabus_complete/OE%20Python%20Programming%20SEM%201_230814_135053.pdf)
 
 * Topics:
 
