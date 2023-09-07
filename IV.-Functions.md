@@ -1,1 +1,141 @@
-# TODO
+## Introduction
+
+So far we have seen and used some functions without delving too deep into them. In this section, we will look at them more closely, and also make our own functions.
+
+Here are some of the functions we have used so far:
+```py
+>>> print("Hello")
+Hello
+
+>>> type(3)
+<class 'int'>
+
+>>> dir(str) # this function is used to know what sort of functions (methods) can be directly called on primitive types (here str - strings)
+.... # long list of function/method names (we'll look into what methods are later on for now we will use them interchangeably)
+
+>>> "random@gmail.com".count('@') # this method is provided by default for str types by python and can be used by using the ".". We can see what is available by checking the dir for other types (int, float, etc.)
+1
+```
+
+## What is a function?
+
+Functions are similar to the Maths kind `f(x) = x + 1` where there is an input (recall the first wiki intro article) and there is some computation (here x + 1) that is performed by the computer and a result is returned (in the above example `x + 1` is returned).
+
+One could also understand them to be blocks of code that are named, hence making them reusable.
+
+To use `x + 1` repeatedly on different numbers, we call the function `f` and together with its input `f(x)` (i.e. f of x).
+
+##  Python Functions
+
+```py
+
+# function that adds 1
+
+# Option 1
+def f(x):
+    return x + 1
+
+# Option 2 - With Type Hinting (hints about the types of values and return types of functions)
+
+# var: type
+# -> type: (This tells us what type will be returned by the function)
+def f(x: int) -> int:
+    return x + 1
+
+
+# Option 3 - Multiple type hints
+
+# int|float - either int or float
+def f(x: int|float) -> int|float:
+    return x + 1
+
+# NOTE: Python ignores type hints but we write them to make code reasoning about code and documenting it easy.
+
+```
+
+
+### How do you use these functions?
+
+```py
+
+# we will have to print the value else we won't be able to see what the function returns
+
+
+# This is called "calling" functions
+v = f(3)
+print(v)
+
+l = 4.5
+y = f(l)
+print(y)
+```
+
+### Can functions return nothing?
+
+We've been using it all along with print
+```py
+>>> type(print(3)) # to see the return type you will have to call the function as the type is defined after some work is done and returned by the computer
+3 # this is the printed output to the computer's console/terminal
+<class NoneType> # this is the returned value
+```
+
+How do we define our own functions that don't return anything?
+
+```py
+
+# Option 1
+# this function also takes no input
+def return_nothing():
+    # insert your code
+   return
+
+# Option 2
+def return_nothing() -> None:
+    # your code
+    return None
+
+# Option 3 - Implict return None (does it automatically)
+def return_nothing(x):
+   print(x)
+  
+
+# To call the functions just use the function name with the (<if parameters are present>)
+return_something()
+return_something("hello")
+
+```
+
+### Here's some examples
+
+```py
+
+# function that calculates mean
+
+def mean(l: list) -> float:
+    total = 0
+    no_of_items = len(l)
+
+    if no_of_items == 0:
+        print("No values were provided hence no mean")
+        return 0
+
+    print(f"No. of items: {no_of_items}")
+
+    for i in l:
+        total += i
+    
+    print(f"Total: {total}")
+    
+    mn = total / no_of_items
+    
+    return mn
+
+list_of_nums = [1,2,3,4,5]
+m = mean(list_of_nums)
+
+print(f'Calculated mean: {m}')
+```
+
+
+## Tasks
+1. Write 5 of your own functions demonstrating different things you've learnt and also document them with comments explaining them.
