@@ -326,3 +326,8 @@ while True:
     print("This will never stop until you force stop it.")
 
 ```
+
+## Tasks
+1. Explore list/tuple/set comprehensions and write some programs demonstrating them
+2. Find the hidden questions in this wiki series (since the start) and answer them. 
+3. Save all your code in a single `.py` file and run it using IDLE, maybe even try running it using the terminal.
