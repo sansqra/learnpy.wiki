@@ -209,8 +209,59 @@ In this example, we create a lambda function called add that takes two arguments
 
 Lambda functions are typically used for small, simple operations where defining a full function with `def` would be overkill or less readable.
 
----
 
+## Parameters and arguments for functions
+
+Functions can take parameters, which are variables or values that you pass into the function when you call it. These parameters are also referred to as arguments. Parameters define the input requirements of a function, and arguments are the actual values or variables you provide when calling the function.
+
+1. Parameters in Function Definition:
+When you define a function, you can specify one or more parameters. Parameters act as placeholders for the values that will be passed to the function when it's called. They are declared in the function's signature using parentheses.
+
+Example:
+
+```py
+def greet(name):
+    print(f"Hello, {name}!")
+
+# In this function, 'name' is a parameter.
+```
+
+2. Arguments in Function Call:
+When you call a function, you provide the actual values or variables that match the parameters defined in the function's signature. These values or variables are called arguments.
+
+Example:
+```py
+greet("Alice")
+# Here, "Alice" is the argument passed to the 'name' parameter in the 'greet' function.
+```
+
+3. Multiple Parameters:
+Functions can have multiple parameters, and you pass arguments for each parameter in the order they are defined.
+
+Example:
+```py
+def add_numbers(a, b):
+    result = a + b
+    return result
+
+sum_result = add_numbers(5, 3)
+# Here, 5 and 3 are arguments passed to the 'a' and 'b' parameters in the 'add_numbers' function.
+```
+
+
+4. Default Parameters:
+You can assign default values to parameters in a function. If an argument is not provided for a parameter, the default value will be used.
+
+Example:
+```py
+def greet(name="Guest"):
+    print(f"Hello, {name}!")
+
+greet()
+# Here, no argument is passed, so the default value "Guest" is used for the 'name' parameter.
+```
+
+---
 ## Tasks
 1. Write 5 of your own functions demonstrating different things you've learnt and also document them with comments explaining them.
 2. (Challenging) Use the `sorted` function with the `key` attribute and pass in a lambda. If you can't get it, ask Google or ChatGPT and try many examples on your own.
