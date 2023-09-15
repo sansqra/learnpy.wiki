@@ -86,57 +86,65 @@ Most explanations in this section were contributed by two of your classmates and
 
 ```py
 
-# this is how you create a dictionary
+# This is how you create a dictionary
 student= { 
     "name": "vicky",
      "age": "18",
      "courses": ["maths", "compsci"]
 }
-\
-
-#print(len(student))
-
-#this is to be used when we want to see what keys we have in the dictionary
-#print(student.keys())  
-  
-#print(student.values())# this is to be used when we want to see what values we have stored in the keys
-
-#print(student.items())# this is to be used when we want to see both keys and the values in the dictionary
-
-#for key in student :
-    #print(key)
-         #the for loop over here prints just the keys and not the values  
-
-#for values in student :
-    #print(values)
-
-#for key, value in student.items():
-    #print(key, value)
-        #when we use items in the for loop, we can print both keys  and values simultaneously
 
 
-#student["phone"] = "9874321"
-#student["name"] = "jane"
+#this will show us how many (number of) keys we have in our dictionary
+print(len(student))
 
-#to update we can use either the upar ka method or the one mentioned down
+# This is to be used when we want to see what keys we have in the dictionary
+print(student.keys())
 
+# This is to be used when we want to see what values we have stored in the keys
+print(student.values())
+
+# This is to be used when we want to see both keys and the values in the dictionary
+print(student.items())
+
+# The for loop over here prints just the keys and not the values
+for key in student :
+    print(key)  
+
+# when we use items in the for loop, we can print both keys and values simultaneously
+for key, value in student.items():
+    print(key, value)
+        
+
+# This is one way to update values in a dictionary using the keys as indexes.
+student["phone"] = "9874321"
+student["name"] = "jane"
+
+
+# to update we can use either the upar ka method or the one mentioned down
 
 student.update({"name":"jane",
                 "age": "23",
               "phone": "9874561230"})
 
 
-#print(student["courses"])# "[]" compulsory
-#print(student.get("courses"))# "()" compulsory
+# Importance of [] when accessing values (indexing) in dictionaries with keys
 
-#del student["age"] #will totally delete the value, cannot access it again
+print(student["courses"]) # "[]" compulsory
+print(student.get("courses")) # "()" compulsory -> this is also known as a METHOD. (check the function's section to recall)
 
-#dage = student.pop("age")#pop method will remove but also return that value
 
+# will totally delete the value, and cannot access it again
+del student["age"] 
+
+# pop method will remove but also return that value, but the following will return an error as student["age"] was removed with del
+dage = student.pop("age")
+n = student.pop("courses")
+
+# printing the entire dictionary
 print(student)
 
+# age has been deleted, trying to print will error
 print(age)
-
 
 ```
 
