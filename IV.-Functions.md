@@ -17,6 +17,14 @@ Hello
 1
 ```
 
+## What is a scope?
+
+This is by far the most important section in all of Python. And it would be better to do some external reading on this.
+
+Here's a resource that's simple to read and understand.
+
+[Python Scopes](https://www.w3schools.com/python/python_scope.asp)
+
 ## What is a function?
 
 Functions are similar to the Maths kind `f(x) = x + 1` where there is an input (recall the first wiki intro article) and there is some computation (here x + 1) that is performed by the computer and a result is returned (in the above example `x + 1` is returned).
