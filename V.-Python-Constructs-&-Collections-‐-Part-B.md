@@ -73,3 +73,70 @@ while True:
     print("This will never stop until you force stop it.")
 
 ```
+
+## Dictionaries
+
+A Python Dictionary (also known as Maps or Hash maps or records in other programming languages) is a key-value pair. Think of it as an actual dictionary, where you have a word you want to look up, and besides the word - once you've found it - is its meaning.
+
+Here the key would be the word you are looking up, and the value is the meaning of the word as a phrase/sentence.
+
+Similar to that, are python dictionaries.
+
+Most explanations in this section were contributed by two of your classmates and presented in class and will be presented below as-is, albeit with some formatting.
+
+```py
+
+# this is how you create a dictionary
+student= { 
+    "name": "vicky",
+     "age": "18",
+     "courses": ["maths", "compsci"]
+}
+\
+
+#print(len(student))
+
+#this is to be used when we want to see what keys we have in the dictionary
+#print(student.keys())  
+  
+#print(student.values())# this is to be used when we want to see what values we have stored in the keys
+
+#print(student.items())# this is to be used when we want to see both keys and the values in the dictionary
+
+#for key in student :
+    #print(key)
+         #the for loop over here prints just the keys and not the values  
+
+#for values in student :
+    #print(values)
+
+#for key, value in student.items():
+    #print(key, value)
+        #when we use items in the for loop, we can print both keys  and values simultaneously
+
+
+#student["phone"] = "9874321"
+#student["name"] = "jane"
+
+#to update we can use either the upar ka method or the one mentioned down
+
+
+student.update({"name":"jane",
+                "age": "23",
+              "phone": "9874561230"})
+
+
+#print(student["courses"])# "[]" compulsory
+#print(student.get("courses"))# "()" compulsory
+
+#del student["age"] #will totally delete the value, cannot access it again
+
+#dage = student.pop("age")#pop method will remove but also return that value
+
+print(student)
+
+print(age)
+
+
+```
+
