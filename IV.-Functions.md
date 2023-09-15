@@ -195,6 +195,21 @@ m = mean(list_of_nums)
 print(f'Calculated mean: {m}')
 ```
 
+## `lambda` functions
+
+In Python, a lambda function is like a tiny, anonymous (unnamed) function that you can use when you need a small piece of code to do something simple. It's often used for quick tasks, like sorting or filtering data.
+
+```py
+add = lambda x, y: x + y
+result = add(5, 3)
+print(result)  # Output: 8
+```
+
+In this example, we create a lambda function called add that takes two arguments x and y, and returns their sum. Then, we call the add function with 5 and 3 as arguments, which adds them together and stores the result in the result.
+
+Lambda functions are typically used for small, simple operations where defining a full function with `def` would be overkill or less readable.
+
+---
 
 ## Tasks
 1. Write 5 of your own functions demonstrating different things you've learnt and also document them with comments explaining them.
