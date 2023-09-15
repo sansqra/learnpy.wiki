@@ -25,6 +25,34 @@ One could also understand them to be blocks of code that are named, hence making
 
 To use `x + 1` repeatedly on different numbers, we call the function `f` and together with its input `f(x)` (i.e. f of x).
 
+## `return`
+
+The `return` keyword is used to terminate the function, signifying that we are done with our work and we are not ready to return a result to the place that called the function (see the following examples to understand what function call is).
+
+The `return` type (what kind of data is to be given back, i.e int/float/str/list/bool/dict/tuple etc.) of the function is decided based on what is returned.
+
+For the `print` function, we see that the return value is None (NoneType). This means that we do not want any result from the function we simply wish to tell the computer to print the value we give the function.
+
+```py
+>>> type(print('hello'))
+hello
+<class 'NoneType'>
+```
+
+Notice, that in order to get the return type (type of data) of the print function we must call it i.e. `print(<some value of your choice>)` (because for the function to output it's return type it first needs to execute which is done when using `()` to call/use the function).
+
+If we simply wish to know what type print is and not its return type we could do the following:
+
+```py
+>>> type(print)
+<class 'builtin_function_or_method'>
+```
+
+This tells us that `print` is a function built into Python, that is, it is given to us free by Python we did not have to create it, we simply use it.
+
+Also notice that it says that it is a function or method. Which should strike you as something to look out for. Something to think about (will be covered later) the difference between a function and a method.
+
+
 ##  Python Functions
 
 ```py
@@ -38,7 +66,7 @@ def f(x):
 # Option 2 - With Type Hinting (hints about the types of values and return types of functions)
 
 # var: type
-# -> type: (This tells us what type will be returned by the function)
+# -> type: (This tells us what type will be returned by the function. Python ignores all these types. But it is useful when reading code for understanding)
 def f(x: int) -> int:
     return x + 1
 
@@ -54,7 +82,7 @@ def f(x: int|float) -> int|float:
 ```
 
 
-### How do you use these functions?
+### How do you use these functions? (Function Calling)
 
 ```py
 
@@ -107,6 +135,37 @@ return_something("hello")
 
 ### Here's some examples
 
+1. Function that computes even/odd
+```py
+
+def is_even(num: int) -> bool:
+    if num % 2 == 0:
+        return True
+    # else: <- Omitting else because there is no code after this and return anyway ends the function.
+    
+    # this acts as an else
+    return False
+
+# Option 2 - same as the previous function
+
+def is_even_2(num):
+    if num % 2 == 0:
+        return True
+    else:
+        return False
+
+# Here's how you take input from a user
+
+x = input("Enter a value to check for even or odd: ")
+x = int(x) # we have to convert the previous value of x to int, because the `input` function always returns a string, which won't work with our even/odd logic
+
+result = is_even(x)
+
+print(f"is_even({x}) -> {result}")
+
+```
+
+2. Function that calculates mean
 ```py
 
 # function that calculates mean
