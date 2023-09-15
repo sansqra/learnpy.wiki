@@ -148,3 +148,33 @@ print(age)
 
 ```
 
+## List Comprehensions
+
+Python list comprehension is a concise and elegant way to create lists. It allows you to create a new list by applying an expression to each item in an iterable (e.g., a list, tuple, string, or range) and optionally filtering the items based on a condition.
+
+
+Examples:
+
+1. List containing squares of numbers
+
+```py
+squares = [x**2 for x in range(1, 6)]
+# Result: [1, 4, 9, 16, 25]
+```
+
+2. Filtering even numbers from a list:
+
+```py
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9]
+even_numbers = [x for x in numbers if x % 2 == 0]
+# Result: [2, 4, 6, 8]
+```
+
+3. Creating a list of uppercase letters from a string:
+
+```py
+text = "Hello, World!"
+uppercase_letters = [letter for letter in text if letter.isupper()]
+# Result: ['H', 'W']
+```
+
