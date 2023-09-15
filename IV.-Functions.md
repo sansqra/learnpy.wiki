@@ -213,3 +213,4 @@ Lambda functions are typically used for small, simple operations where defining 
 
 ## Tasks
 1. Write 5 of your own functions demonstrating different things you've learnt and also document them with comments explaining them.
+2. (Challenging) Use the `sorted` function with the `key` attribute and pass in a lambda. If you can't get it, ask Google or ChatGPT and try many examples on your own.
